@@ -1,0 +1,8 @@
+# Project Overview
+
+Stocksmart is an intelligent inventory management system for tracking products, quantities, and stock value. It flags items at or below their reorder level so they can be replenished on time.
+
+## Main functions
+- Add and view inventory items
+- Save inventory records in JSON
+- Show low-stock alerts
