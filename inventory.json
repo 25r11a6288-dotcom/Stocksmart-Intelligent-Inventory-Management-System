@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "name": "Notebook",
+    "quantity": 20,
+    "reorder_level": 5,
+    "unit_price": 3.5
+  }
+]
